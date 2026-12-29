@@ -1,0 +1,28 @@
+<svg viewBox="0 0 1180 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bedside table elevations" style="width:100%;height:auto;display:block;background:#fff">
+<text x="260.0" y="34" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold">FRONT — 400 wide × 500 high (40 × 50 cm)</text>
+<rect x="105.3" y="60.0" width="309.4" height="56.1" fill="#e2d0ac" stroke="#a98f5f" stroke-width="2"/>
+<rect x="105.3" y="131.39999999999998" width="309.4" height="153.0" fill="#f3ead9" stroke="#b09a76" stroke-width="2"/>
+<rect x="90.0" y="60.0" width="15.299999999999999" height="425.0" fill="#e0cda6" stroke="#8a7350" stroke-width="3"/>
+<rect x="414.7" y="60.0" width="15.299999999999999" height="425.0" fill="#e0cda6" stroke="#8a7350" stroke-width="3"/>
+<rect x="105.3" y="469.7" width="309.4" height="15.299999999999999" fill="#c99a63" stroke="#8a7350" stroke-width="3"/>
+<rect x="105.3" y="284.4" width="309.4" height="15.299999999999999" fill="#c99a63" stroke="#8a7350" stroke-width="3"/>
+<rect x="105.3" y="116.1" width="309.4" height="15.299999999999999" fill="#c99a63" stroke="#8a7350" stroke-width="3"/>
+<rect x="107.85" y="302.25" width="304.3" height="164.9" fill="#e8d3a8" stroke="#8a7350" stroke-width="3"/>
+<circle cx="260.0" cy="395.75" r="10" fill="#f8f3e8" stroke="#6b5836" stroke-width="3"/>
+<circle cx="260.0" cy="344.75" r="7" fill="#b8b0a0" stroke="#6b5836" stroke-width="2.5"/>
+<text x="260.0" y="384.7" text-anchor="middle" font-family="Arial" font-size="27" font-weight="bold" fill="#7a5c2e">DRAWER FRONT 358 × 194</text>
+<text x="260.0" y="207.9" text-anchor="middle" font-family="Arial" font-size="26" fill="#2c5f7c">OPEN CUBBY 180 high</text>
+<text x="260.0" y="88.05" text-anchor="middle" font-family="Arial" font-size="22" fill="#555">tray top — guard 66 above shelf</text>
+<line x1="90.0" y1="529.0" x2="430.0" y2="529.0" stroke="#333" stroke-width="2.5"/><line x1="90.0" y1="503.0" x2="90.0" y2="555.0" stroke="#333" stroke-width="2.5"/><line x1="430.0" y1="503.0" x2="430.0" y2="555.0" stroke="#333" stroke-width="2.5"/><text x="260.0" y="519.0" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold" fill="#222">400</text>
+<line x1="484.0" y1="60.0" x2="484.0" y2="485.0" stroke="#333" stroke-width="2.5"/><line x1="458.0" y1="60.0" x2="510.0" y2="60.0" stroke="#333" stroke-width="2.5"/><line x1="458.0" y1="485.0" x2="510.0" y2="485.0" stroke="#333" stroke-width="2.5"/><text x="470.0" y="272.5" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold" fill="#222" transform="rotate(-90 470.0 272.5)">500</text>
+<text x="260.0" y="577.0" text-anchor="middle" font-family="Arial" font-size="24" fill="#555">overall 400 × 350 × 500 mm = 40 × 35 × 50 cm · sides to floor · drawer cavity 200 · open back</text>
+<text x="788.75" y="34" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold">SIDE — 350 deep × 500 high</text>
+<rect x="640.0" y="60.0" width="297.5" height="425.0" fill="#e8dcc4" stroke="#8a7350" stroke-width="3"/>
+<rect x="922.2" y="60.0" width="15.299999999999999" height="56.1" fill="#c99a63" stroke="#8a7350" stroke-width="2"/>
+<rect x="640.0" y="302.25" width="15.299999999999999" height="164.9" fill="#e8d3a8" stroke="#8a7350" stroke-width="2"/>
+<rect x="640.0" y="469.7" width="280.5" height="15.299999999999999" fill="#c99a63" stroke="#8a7350" stroke-width="3"/>
+<rect x="640.0" y="284.4" width="280.5" height="15.299999999999999" fill="#c99a63" stroke="#8a7350" stroke-width="3"/>
+<rect x="640.0" y="116.1" width="297.5" height="15.299999999999999" fill="#c99a63" stroke="#8a7350" stroke-width="3"/>
+<line x1="640.0" y1="529.0" x2="937.5" y2="529.0" stroke="#333" stroke-width="2.5"/><line x1="640.0" y1="503.0" x2="640.0" y2="555.0" stroke="#333" stroke-width="2.5"/><line x1="937.5" y1="503.0" x2="937.5" y2="555.0" stroke="#333" stroke-width="2.5"/><text x="788.75" y="519.0" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold" fill="#222">350</text>
+<text x="788.75" y="577.0" text-anchor="middle" font-family="Arial" font-size="24" fill="#555">front ◀ boards 330 deep (top shelf 350) ▶ open back</text>
+</svg>
