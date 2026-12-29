@@ -1,0 +1,62 @@
+<svg viewBox="-90 0 2530 1315" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ONE BOARD — 18 mm MDF 2440 × 1220 (shoe rack + bedside table) sheet layout" style="width:100%;height:auto;display:block;background:#f3efe8">
+<defs><pattern id="hatchONE" width="42" height="42" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="42" height="42" fill="#eee9dd"/><line x1="0" y1="0" x2="0" y2="42" stroke="#d8d0bf" stroke-width="10"/></pattern></defs>
+<rect x="0" y="0" width="2440" height="1220" fill="url(#hatchONE)" stroke="#333" stroke-width="6"/>
+<rect x="5" y="5" width="2430" height="1210" fill="none" stroke="#999" stroke-width="3" stroke-dasharray="18 12"/>
+<line x1="5" y1="5" x2="2435" y2="5" stroke="#bbb" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="5" y1="329" x2="2435" y2="329" stroke="#bbb" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="5" y1="623" x2="2435" y2="623" stroke="#bbb" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="5" y1="977" x2="2435" y2="977" stroke="#bbb" stroke-width="2" stroke-dasharray="10 8"/>
+<rect x="5" y="5" width="600" height="320" fill="#3d7ea6" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="305.0" y="157.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">SH-01</text>
+<text x="305.0" y="199.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">600 × 320</text>
+<rect x="609" y="5" width="600" height="320" fill="#3d7ea6" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="909.0" y="157.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">SH-01</text>
+<text x="909.0" y="199.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">600 × 320</text>
+<rect x="1213" y="5" width="964" height="320" fill="#3d7ea6" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="1695.0" y="157.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">SH-02</text>
+<text x="1695.0" y="199.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">964 × 320</text>
+<rect x="5" y="329" width="964" height="290" fill="#3d7ea6" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="487.0" y="466.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">SH-03</text>
+<text x="487.0" y="508.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">964 × 290</text>
+<rect x="973" y="329" width="964" height="290" fill="#3d7ea6" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="1455.0" y="466.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">SH-03</text>
+<text x="1455.0" y="508.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">964 × 290</text>
+<rect x="5" y="623" width="500" height="350" fill="#c97b3d" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="255.0" y="790.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">BD-01</text>
+<text x="255.0" y="832.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">500 × 350</text>
+<rect x="509" y="623" width="500" height="350" fill="#c97b3d" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="759.0" y="790.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">BD-01</text>
+<text x="759.0" y="832.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">500 × 350</text>
+<rect x="1013" y="623" width="364" height="350" fill="#c97b3d" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="1195.0" y="790.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">BD-02</text>
+<text x="1195.0" y="832.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">364 × 350</text>
+<rect x="1381" y="623" width="364" height="330" fill="#c97b3d" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="1563.0" y="780.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">BD-03</text>
+<text x="1563.0" y="822.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">364 × 330</text>
+<rect x="1749" y="623" width="364" height="330" fill="#c97b3d" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="1931.0" y="780.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">BD-03</text>
+<text x="1931.0" y="822.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">364 × 330</text>
+<rect x="2117" y="623" width="300" height="338" fill="#c97b3d" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="2267.0" y="784.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">BD-08</text>
+<text x="2267.0" y="826.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">300 × 338</text>
+<rect x="5" y="977" width="358" height="194" fill="#c97b3d" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="184.0" y="1066.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">BD-04</text>
+<text x="184.0" y="1108.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">358 × 194</text>
+<rect x="367" y="977" width="364" height="66" fill="#c97b3d" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="549.0" y="1002.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="bold" fill="#fff">BD-05</text>
+<text x="549.0" y="1044.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#fff">364 × 66</text>
+<rect x="735" y="977" width="300" height="150" fill="#c97b3d" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="885.0" y="1044.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">BD-06</text>
+<text x="885.0" y="1086.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">300 × 150</text>
+<rect x="1039" y="977" width="300" height="150" fill="#c97b3d" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="1189.0" y="1044.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">BD-06</text>
+<text x="1189.0" y="1086.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">300 × 150</text>
+<rect x="1343" y="977" width="302" height="150" fill="#c97b3d" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="1494.0" y="1044.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">BD-07</text>
+<text x="1494.0" y="1086.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">302 × 150</text>
+<rect x="1649" y="977" width="302" height="150" fill="#c97b3d" fill-opacity="0.82" stroke="#222" stroke-width="3"/>
+<text x="1800.0" y="1044.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#fff">BD-07</text>
+<text x="1800.0" y="1086.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#fff">302 × 150</text>
+<text x="1220.0" y="1278" text-anchor="middle" font-family="Arial" font-size="36" fill="#333">2440 mm along sheet (grain direction) →</text>
+<text x="-42" y="610.0" text-anchor="middle" font-family="Arial" font-size="36" fill="#333" transform="rotate(-90 -42 610.0)">1220 mm</text>
+</svg>

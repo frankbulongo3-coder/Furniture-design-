@@ -1,0 +1,8 @@
+<svg viewBox="0 0 123.0 111.4" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SH4-06 Back panel 0.6 cm thick" style="width:100%;height:auto;display:block">
+<defs><pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4 L4 0" stroke="#b39a68" stroke-width="0.5"/></pattern></defs>
+<rect x="9.5" y="6.5" width="104.0" height="95.2" fill="#d8c49a" fill-opacity="0.92" stroke="#5f3d22" stroke-width="0.55" stroke-dasharray="2.2 1.4"/>
+<rect x="9.5" y="6.5" width="104.0" height="95.2" fill="url(#hatch)"/>
+<line x1="9.5" y1="4.3" x2="113.5" y2="4.3" stroke="#333" stroke-width="0.4"/><line x1="9.5" y1="3.1" x2="9.5" y2="5.5" stroke="#333" stroke-width="0.4"/><line x1="113.5" y1="3.1" x2="113.5" y2="5.5" stroke="#333" stroke-width="0.4"/><text x="61.5" y="3.3" text-anchor="middle" font-family="Arial" font-size="4.2" font-weight="bold" fill="#222">104 cm</text>
+<line x1="7.3" y1="6.5" x2="7.3" y2="101.7" stroke="#333" stroke-width="0.4"/><line x1="6.1" y1="6.5" x2="8.5" y2="6.5" stroke="#333" stroke-width="0.4"/><line x1="6.1" y1="101.7" x2="8.5" y2="101.7" stroke="#333" stroke-width="0.4"/><text x="6.1" y="54.1" text-anchor="middle" font-family="Arial" font-size="4.2" font-weight="bold" fill="#222" transform="rotate(-90 6.1 54.1)">95.2 cm</text>
+<text x="61.5" y="55.8" text-anchor="middle" font-family="Arial" font-size="4.4" font-weight="bold" fill="#5d4a2e">SH4-06 ×1</text>
+</svg>
