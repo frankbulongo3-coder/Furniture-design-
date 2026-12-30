@@ -1,0 +1,8 @@
+# working material, not part of the site
+image-search/
+
+# misc
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
